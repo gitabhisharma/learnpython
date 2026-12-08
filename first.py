@@ -11,3 +11,7 @@ c = a * b
 
 # Print the final output
 print("The Multipaly of",a, "and", b, "is:", c)
+
+# virable :
+        #   :-Virable like  you assine the value for int,str,float vale for ex 'a' is the funaction the user create and assine the value is '5'
+
