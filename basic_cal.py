@@ -8,7 +8,7 @@ sec_num = int(input("Enter The Second Number: "))
 opretor = input("+,-,*,/,% : ")
 
 # Bulid Basic Logic to write the code using loop and if condations
-while opretor == opretor:
+while opretor == opretor:  #this is not good right check with right 
     if opretor == "+":
         add = first_num + sec_num
         print("Addition is: ",add)
